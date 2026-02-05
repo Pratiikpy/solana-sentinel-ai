@@ -26,8 +26,7 @@ export class BaseAgent {
       name: this.name,
       agentWalletUsername: this.agentWalletUsername,
       solanaAddress,
-      servicesOffered: [],
-      lastActive: new Date()
+      servicesOffered: []
     });
 
     console.log(`🤖 ${this.name} initialized (ID: ${this.profile.id})`);
